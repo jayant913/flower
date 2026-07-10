@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Contact Us</title>
+    
+
+	<style>
+				* {
+			margin: 0;
+			padding: 0;
+			box-sizing: border-box;
+			font-family: "Poppins", sans-serif;
+		}
+
+		body {
+			background: #f2ede8;
+			min-height: 100vh;
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			padding: 40px;
+		}
+		 @keyframes myAnimation {
+			  100%   {background-color: red;}
+			  
+			  30%  {background-color: blue;}
+			  
+			  60%  {background-color: orange;}
+			  
+			  100% {background-color: pink;}
+			}
+		.contact-section {
+			width: 100%;
+			max-width: 1300px;
+			display: grid;
+			grid-template-columns: 1fr 1.3fr;
+			gap: 50px;
+			align-items: center;
+			animation-name: myAnimation;
+			  animation-duration: 6s;
+		}
+
+		.image-container img {
+			width: 100%;
+			height: 650px;
+			object-fit: cover;
+		}
+
+		.contact-container h1 {
+			font-size: 5rem;
+			font-weight: 700;
+			margin-bottom: 40px;
+			color: #000;
+		}
+
+		.contact-box {
+			border: 1px solid #222;
+			display: flex;
+			min-height: 450px;
+		}
+
+		.form-side {
+			flex: 1;
+			padding: 50px 40px;
+		}
+
+		.info-side {
+			width: 250px;
+			padding: 50px 40px;
+			border-left: 1px solid #222;
+			display: flex;
+			flex-direction: column;
+			justify-content: space-between;
+		}
+
+		.input-group {
+			margin-bottom: 35px;
+		}
+
+		.input-group label {
+			display: block;
+			margin-bottom: 10px;
+			font-size: 18px;
+			color: #222;
+		}
+
+		.input-group input,
+		.input-group textarea {
+			width: 100%;
+			border: none;
+			border-bottom: 2px solid #222;
+			background: transparent;
+			outline: none;
+			padding: 10px 0;
+			font-size: 16px;
+		}
+
+		textarea {
+			resize: none;
+		}
+
+		button {
+			background: #000;
+			color: #fff;
+			border: none;
+			padding: 15px 45px;
+			border-radius: 30px;
+			cursor: pointer;
+			font-size: 16px;
+			margin-top: 10px;
+			transition: 0.3s ease;
+		}
+
+		button:hover {
+			opacity: 0.85;
+		}
+
+		.info-item h3 {
+			font-size: 18px;
+			margin-bottom: 8px;
+			color: #000;
+		}
+
+		.info-item p {
+			color: #555;
+			line-height: 1.6;
+		}
+
+		.social-icons {
+			display: flex;
+			gap: 25px;
+		}
+
+		.social-icons a {
+			color: #000;
+			font-size: 22px;
+			transition: 0.3s;
+		}
+
+		.social-icons a:hover {
+			transform: translateY(-3px);
+		}
+
+		@media (max-width: 900px) {
+			.contact-section {
+				grid-template-columns: 1fr;
+			}
+
+			.contact-container h1 {
+				font-size: 3.5rem;
+			}
+
+			.contact-box {
+				flex-direction: column;
+			}
+
+			.info-side {
+				width: 100%;
+				border-left: none;
+				border-top: 1px solid #222;
+				gap: 25px;
+			}
+
+			.image-container img {
+				height: 450px;
+			}
+		}
+	
+    </style>
+</head>
+<body>
+
+    <section class="contact-section">
+
+        <!-- Left Image -->
+        <div class="image-container">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=800"
+                alt="Fashion Models">
+        </div>
+
+        <!-- Right Content -->
+        <div class="contact-container">
+
+            <h1>Contact Us</h1>
+
+            <div class="contact-box">
+
+                <!-- Form -->
+                <div class="form-side">
+                    <form>
+                        <div class="input-group">
+                            <label>Full Name</label>
+                            <input type="text">
+                        </div>
+
+                        <div class="input-group">
+                            <label>E-mail</label>
+                            <input type="email">
+                        </div>
+
+                        <div class="input-group">
+                            <label>Message</label>
+                            <textarea rows="3"></textarea>
+                        </div>
+
+                        <button type="submit">Contact Us</button>
+                    </form>
+                </div>
+
+                <!-- Info -->
+                <div class="info-side">
+                    <div class="info-item">
+                        <h3>Contact</h3>
+                        <p>hi@fashion.com</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h3>Based in</h3>
+                        <p>San Francisco,<br>California</p>
+                    </div>
+
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-x-twitter"></i></a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+</body>
+</html>
